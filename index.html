@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV de Gabriel Perthuis-Limousin, Stagiaire</title>
+    <!-- La balise link permet d'appeler un fichier distant
+     on définit la relation entre les fichier : rel="stylesheet"
+     et on ajoute le chemin vers le fichier : href="..."  -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Ceci est un commntaire, il ne se voit que dans la source -->
+    <!-- Pour faciliter la mise en page en CSS, on crée un div dans laquelle
+    on met tout notre contenu. On lui donne l'id "wrapper"  -->
+     <div id="wrapper"> 
+        <!-- A l'intérieur, une balise header pour l'entête : -->
+        <header>
+            <h1>CV de Gabriel Perthuis-Limousin, Stagiaire</h1>
+            <p> je suis un <strong> jeune</strong>  <em>de 19 ans</em></p>
+            <!-- Une balise address pour les éléments de contact :  -->
+             <address>
+                <span>Mail : </span>
+                <a href="mailto:perthuislimousingabriel@gmail.com">perthuislimousingabriel@gmail.com</a>
+                <br>
+                <span>Tél : </span>
+                <a href="tel:06 95 70 25 52">06 95 70 25 52</a>
+             </address>
+             <!-- Une balise nav pour la nivagation dans notre page -->
+            <nav>
+                <!-- On utilise une liste parce que c'est l'usage -->
+                 <ul>
+                    <li><a href="#Experience"> Experiences</a><li>
+                    <li> <a href="#formations"> formations</a></li>
+                 </ul>
+            </nav>
+
+        </header>
+        <!-- Le contenu principal dans une balise main -->
+        <main>
+             <!-- La section "Experience"-->
+              <section id="Experience">
+                <h2>Expériences professionnelles :</h2>
+                <div>
+                    <h3> stage dans un cabiner d'architecte AT HOME </h3>
+                    <p class="date">
+                        27/05/2024
+                    </p>
+                    <p>
+                        Reproduction d'une maison en 3D 
+                    </p>
+                </div>
+                <div> 
+                    <h3>stage en sav MAGASIN DE ELETRO MENAGER REPARETOUT </h3>
+                    <p class="date">
+                        27/03/2023
+                    </p>
+                    <p>
+                        vide 
+                    </p>
+                </div>
+                <div>
+                    <h3> stage d'antenniste SARL IRT </h3> 
+                    <p class="date"> 
+                        23/01/2023
+                    </p>
+                    <p>
+                        Assistance d'un antenniste sur tours 
+                    </p>
+                </div>
+                <div>
+                    <h3>Stage d'observation CGI France</h3>
+                    <p class="date"> 
+                        23/01/2022
+                    </p>
+                    <p>
+                        observation
+                    </p>
+                </div>
+              </section>
+              <!-- Section pour les formations -->
+              <section id="formations">
+                <h2>Formations :</h2>
+                <div>
+                    <p class="date"> 
+                         Février - Mai 2026 
+                    </p>
+                    <p> 
+                        formation découverte du numérique institut Solacroup 
+                    </p>
+                </div>
+                <div>
+                    <p class="date">
+                        Sep 2023 - Mai 2025
+                    </p>
+                    <p>
+                        Seconde et Première MP3D Charles Tillon Rennes
+                    </p>
+                </div>
+                <div>
+                    <p class="date">
+                        sep 2022 - Mai 2023
+                    </p>
+                    <p>
+                        Seconde MTNE lycée Charles Tillon Rennes 
+                    </p>
+                </div>
+              </section>
+              <section id= "comp">
+                <h2>Compétences </h2>
+                <div>
+                    <h3>langue :</h3>
+                    <ul>
+                        <li> Français : langue maternel </li>
+                        <li> Anglais : Niveau A2 </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Technique :</h3>
+                    <ul>
+                        <li> HTML/CSS </li>
+                        <li> JavaScript </li>
+                    </ul>
+                </div>
+              </section>
+        </main>
+        <!-- Le pied de page dans une balise footer -->
+        <footer> 
+
+        </footer>
+     </div>
+</body>
+</html>
